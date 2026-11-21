@@ -11,5 +11,3 @@ if sprite and instance_exists(global.selectedSkill)
 	sprite_index = detailSprite;
 }
 
-
-show_debug_message( string(detailSprite) + "," + string(detailText) )

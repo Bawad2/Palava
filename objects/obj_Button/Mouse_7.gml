@@ -1,6 +1,4 @@
 
-show_debug_message(Button_ID)
-
 switch (Button_ID)
 {
 	case 0 :
@@ -26,14 +24,14 @@ switch (Button_ID)
 	
 
 	//buy skills
-	if global.Coins >= global.selectedSkill
+	if global.Coins >= global.selectedSkill.price
 	{
 		global.Coins -= global.selectedSkill.price;
-		array_push( global.CurrentSkills, global.selectedSkill.SkillName);
-		
+		if !array_contains(global.CurrentSkills, global.selectedSkill.SkillName) { array_push( global.CurrentSkills, global.selectedSkill.SkillName)};
+		show_debug_message("You just triggerd the button")
 	}
 	
-
+	show_debug_message("Button is real")
 	
 	break;
 	

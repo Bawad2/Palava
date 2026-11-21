@@ -1,4 +1,4 @@
-draw_text( 120, 200, GPleftH);
+draw_text( 120, 200, global.Coins);
 
 //Calculation for the sprite
 
