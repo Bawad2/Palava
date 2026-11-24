@@ -75,8 +75,10 @@ CoyoteJumpTimer = 0;
 Coins = global.Coins
 
 //attack
- hitboxSpawned = 0
- hitbox = noone;
+HitByAttack = ds_list_create();
+
+
+
 //Upgrades
 global.CurrentSkills[0] = "";
 
@@ -548,22 +550,35 @@ y += yspd;
 }
 stateAttack = function stateAttack()
 {
+	//first frame stuff
 	if sprite_index != spr_PlayerAttack1
 	{
-		sprite_index  = spr_PlayerAttack1;
-		hitbox = instance_create_layer( x + 3*face, y, self.layer, obj_HitBox)
-		with( hitbox) { mask_index = spr_PlayerAttack1 };
+	sprite_index = spr_PlayerAttack1;
+	image_index = 0;
+	ds_list_clear(HitByAttack);
+	}
+	
+	//check for hits
+mask_index = spr_PlayerAttack1HB;
+var HitByAttackFrame = ds_list_create();
+var hits = instance_place_list(x, y, pr_ENEMYS, HitByAttackFrame, false);
+
+if hits > 0 
+{
+	for( var i = 0; i < hits; i ++ )
+	{
+		//if enemy not hit yet
+		var hitID = HitByAttackFrame[|i];
+		if ds_list_find_index(HitByAttack, hitID) == -1 { ds_list_add( HitByAttack, hitID ) }
+		with ( hitID )
+		{
+			Hp --; 
+		}
 		
-	} else { if !instance_exists(hitbox) { state = stateFree; hitboxSpawned = 0; } }
-	
-	/*	if !hitboxSpawned {hitbox = instance_create_layer( x + 3*face, y, self.layer, obj_HitBox) }
-	hitboxSpawned = 1;
-	with( hitbox) { mask_index = spr_PlayerAttack1 }
-		
-	
-	 if !instance_exists(hitbox) { state = stateFree; hitboxSpawned = 0; } 
-	*/
-	
+	}
+}
+
+if animation_end() { state = stateFree; sprite_index = sIdle; } 
 
 
 }

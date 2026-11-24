@@ -549,4 +549,41 @@ i don wanna work on attack yet ....................................
 - alr figure out how to make the text loop instead of one long line
 
 - Im too confused and too sleepy (12:08am)
+---------------------------------------------------DAY 17
+November 22nd, 2026
+
+Im gonna actually watch that tutorial today
+
+-
+
+
+---------------------------------------------------DAY 18
+November 23th, 2026
+
+well guest came yesterday( hena khalamoni re) and i didnt finish doing what i started
+
+tutorail it is( 1:04Pm)
+
+-came back alive from tutu hell( 1:36pm)
+
+alr so basically seperate state. add everything that touches you to a ds_list and boom
+
+end for now gotta study
+
+---------------------------------------------------DAY 19
+November 24th, 2026
+plan was to work more yesterday
+
+life didnt like my plan :wilted_rose:
+
+alr Im actually gonna make the attack real
+
+well  before that since i discoverd the animation end event imma use that
+
+wow i actually did not do shit that 50 mins ( 11:23pm)
+
+-stop trying to change things that work and make the attack work instead thats the goal rn
+
+
+
 

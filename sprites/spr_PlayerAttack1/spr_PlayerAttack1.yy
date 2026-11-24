@@ -32,8 +32,8 @@
   "nineSlice":null,
   "origin":9,
   "parent":{
-    "name":"Player",
-    "path":"folders/Sprites/Player.yy",
+    "name":"Attacks And Hitboxs",
+    "path":"folders/Sprites/Player/Attacks And Hitboxs.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
