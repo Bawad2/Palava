@@ -562,7 +562,10 @@ stateAttack = function stateAttack()
 
 with (hitBox)	
 {
-image_xscale =  other.image_xscale;
+//change the direction of where the hitbox spawns	
+image_xscale =  other.face;
+
+
 //check for hits
 sprite_index = spr_PlayerAttack1HB;
 var HitByAttackFrame = ds_list_create();

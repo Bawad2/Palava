@@ -624,3 +624,7 @@ imma try to fix it and not make it hit every frame
 - that works and a found a bug where hitbox doesn't actually spawn infront the player but to the right of the player
 
 -yo i give up gng( 3:07pm)
+
+- alr i un give up( 6:08pm )
+
+- didnt take that long nice( 6:12pm )
