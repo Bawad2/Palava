@@ -22,6 +22,7 @@ Hp = HpMax;
 
 
 
+
 //spites
 #region
 MaskSprite = spr_Playeridle;
@@ -75,8 +76,8 @@ CoyoteJumpTimer = 0;
 Coins = global.Coins
 
 //attack
-HitByAttack = ds_list_create();
 
+hitBox = noone;
 
 
 //Upgrades
@@ -555,11 +556,15 @@ stateAttack = function stateAttack()
 	{
 	sprite_index = spr_PlayerAttack1;
 	image_index = 0;
-	ds_list_clear(HitByAttack);
+	//ds_list_clear(HitByAttack);
+	hitBox = instance_create_layer( x , y, self.layer, obj_HitBox);
 	}
-	
-	//check for hits
-mask_index = spr_PlayerAttack1HB;
+
+with (hitBox)	
+{
+image_xscale =  other.image_xscale;
+//check for hits
+sprite_index = spr_PlayerAttack1HB;
 var HitByAttackFrame = ds_list_create();
 var hits = instance_place_list(x, y, pr_ENEMYS, HitByAttackFrame, false);
 
@@ -569,16 +574,19 @@ if hits > 0
 	{
 		//if enemy not hit yet
 		var hitID = HitByAttackFrame[|i];
-		if ds_list_find_index(HitByAttack, hitID) == -1 { ds_list_add( HitByAttack, hitID ) }
+		if ds_list_find_index(HitByAttack, hitID) == -1 
+		{ ds_list_add( HitByAttack, hitID ) 
 		with ( hitID )
 		{
-			Hp --; 
+		{
+			Hp -= 1;; 
 		}
-		
+		}
+		}
 	}
 }
-
-if animation_end() { state = stateFree; sprite_index = sIdle; } 
+}
+if animation_end() { state = stateFree; sprite_index = sIdle; instance_destroy(hitBox); } 
 
 
 }

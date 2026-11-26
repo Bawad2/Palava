@@ -586,4 +586,41 @@ wow i actually did not do shit that 50 mins ( 11:23pm)
 
 
 
+---------------------------------------------------DAY 20
+November 25th, 2026
+I DIDNT GO TO THE EXAM TODAY IM SO TUFF
+imma work lots today.
 
+I think i finished the attack thing yesterday lemme check rq
+- GMS2 is updating so lemme figure out what to do after that rq( 12:38pm )
+
+Ig make a enemy is the clear next step. I do lwk wanna make the map rq. Also the skill tree stuff needs to be fixed. I really hope my pixel artist will lock in on time
+
+
+- Alr the attack actually works( 12:49pm )
+- ok im gonna make it so the bullets can be deleted by attacking them
+- im realizing that changing how attacks work will be really helpful for me( 1:01pm )
+basically plan is to create a sparate obj that is obj_hitbox instead and doing all the calculations within that. This way enemy stuff will become much easier for me.
+
+-lemme jus do that rq( 1:04Pm )
+
+- alr seems as tho it is doing the attack calculations every frame instead of just one frame( 1:29pm )
+
+-alr so the decision is that dmg will be calculated every frame but the dmg varibles gon be low(1:42Pm)
+
+-UMM so its not working even remotely as intented (2:03pm)
+imma try to fix it and not make it hit every frame
+
+- TURNS OUT I FUCKED UP WHEN I WAS FOLLOWING THE TUTORAIL. lol anyways fixed it(  2:14pm)
+
+-alr so the attack works fine ( 2:17pm) 
+
+-I really need to fix the "ALT keeps staying pressed down" problem.(2:17 )
+
+-IT WAS BECAUSE OF A FUCKASS ROOMCREATION EVENT(  2:21Pm)
+
+-alr now make bullets break
+
+- that works and a found a bug where hitbox doesn't actually spawn infront the player but to the right of the player
+
+-yo i give up gng( 3:07pm)

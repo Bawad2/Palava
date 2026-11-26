@@ -14,8 +14,9 @@ image_angle = point_direction( obj_Player.x, obj_Player.y, x, y )
 x += xspd;
 y += yspd;
 
-//die if you touch a wall
-//if place_meeting( x, y, obj_wall ) { instance_destroy(); }
+//die if you touch a wall or get attacked
+if place_meeting( x, y, obj_wall ) || place_meeting(x, y, obj_HitBox) { instance_destroy(); }
 
 //hurt the player and die
-if place_meeting( x, y, obj_Player ) { obj_Player.Hp -= Dmg; instance_destroy(); }
+//but die if player is in attack state
+if place_meeting( x, y, obj_Player ) {   obj_Player.Hp -= Dmg; instance_destroy();  }
