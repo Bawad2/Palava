@@ -23,6 +23,7 @@ function getControls(){
 	shiftkey		= keyboard_check(vk_shift) +  gamepad_button_check( 0, gp_shoulderrb );
 	shiftkey		= clamp( shiftkey, 0, 1);
 	ctrl			= keyboard_check(vk_control);
+	debugKey		= keyboard_check_pressed(vk_f3);
 	//Action inputs
 	jumpKey			= keyboard_check(vk_space) + keyboard_check(ord("W")) + gamepad_button_check( 0, gp_face1 )
 	jumpKeyPressed  = keyboard_check_pressed(vk_space) + keyboard_check_pressed(ord("W")) + gamepad_button_check_pressed( 0, gp_face1)

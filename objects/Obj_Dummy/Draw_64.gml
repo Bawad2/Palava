@@ -1,1 +1,0 @@
-draw_text_transformed( x , y - 10, Hp, 3, 3, image_angle)

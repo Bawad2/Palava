@@ -628,3 +628,25 @@ imma try to fix it and not make it hit every frame
 - alr i un give up( 6:08pm )
 
 - didnt take that long nice( 6:12pm )
+
+- what do i work on now....
+
+- really want to work on a map	
+
+- its isnt a map but a like wider place for the player to walk around in ( 7 :14pm)
+
+time for some enemies.
+
+alr so i need some ideas. lemme still some from hollow knight
+1. throws bullets( aspid )
+2. does contact dmg( crawler )
+3. charges towards the player
+4. suicide bomber
+5. throws bullets that track follow you
+
+also hazards that needs to be a key
+
+-rq made it so you can switch between debug mode( 7:37 )
+-yeah so ummm they reason it didn't work was because i didnt even put the manger object in the room
+
+-iv decided to upload a new build to itch and also write a devlog {properly this time} ( 10:36pm )

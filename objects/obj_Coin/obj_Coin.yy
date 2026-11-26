@@ -9,8 +9,8 @@
   "name":"obj_Coin",
   "overriddenProperties":[],
   "parent":{
-    "name":"Shop",
-    "path":"folders/Objects/UI/Shop.yy",
+    "name":"Collect ables",
+    "path":"folders/Objects/Collect ables.yy",
   },
   "parentObjectId":null,
   "persistent":false,
