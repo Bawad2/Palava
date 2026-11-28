@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"Shop",
-    "path":"folders/Sprites/UI/Shop.yy",
+    "name":"Buttons",
+    "path":"folders/Sprites/UI/Buttons.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
