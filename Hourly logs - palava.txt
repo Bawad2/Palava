@@ -650,3 +650,21 @@ also hazards that needs to be a key
 -yeah so ummm they reason it didn't work was because i didnt even put the manger object in the room
 
 -iv decided to upload a new build to itch and also write a devlog {properly this time} ( 10:36pm )
+
+
+
+---------------------------------------------------DAY 21
+November 26th, 2026
+
+
+Enemys it is today( 7:27pm )
+-Imma start with a simple crawler that walks within a certain amount of place and dies when you kill it also damages the player if the hitboxs touch. Also want to make it so it can charge if it sees the player within a certain range( 7:31 PM )
+- the basics for that enemy works( 8:06pm )
+
+abbur SGPT 100. I just hope when i look back at this its not in sorrow.
+
+- it can hurt the player as well now( 8:11pm )
+
+
+
+
