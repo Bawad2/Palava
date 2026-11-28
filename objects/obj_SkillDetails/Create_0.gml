@@ -1,3 +1,4 @@
+TextChanged = 0;
 Text = 0;
 sprite = 0;
 
