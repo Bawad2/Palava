@@ -3,6 +3,7 @@ event_inherited();
 
 //speed
 xspd = 1;
+yspd = 0;
 face = 1;
 
 //Movement limites
@@ -80,4 +81,49 @@ stateRoam = function stateRoam()
 
 }
 stateCharge = function stateCharge()
-{}
+{
+//Charge towards the player
+xspd = 3;
+	
+	
+//X collisons
+ var _subPixel = .5;
+ if place_meeting( x + xspd, y, obj_wall)
+	{
+		
+		//check for slopes
+		if !place_meeting( x + xspd, y - abs(xspd)*2 - 3, obj_wall)
+		{
+			setOnGround()
+			while place_meeting( x + xspd, y , obj_wall) {  y -= _subPixel; }
+		} 
+		//regular collison if no slop but first celling
+		
+		else
+		{
+			//celling check
+			if !place_meeting(x + xspd, y + abs(yspd) + 2, obj_wall) 
+			{
+				while place_meeting( x + xspd, y , obj_wall) { y += 1; }
+			} 
+		//normal
+		else {
+			
+		//scoot up to the wall
+		var _pixelCheck = _subPixel * sign(xspd);
+		
+		
+		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
+			
+		//Change back to last state and stop
+		xspd = 0;
+		x -= sprite_width*face;
+		state = stateRoam;
+			}
+		}
+	}
+
+//move
+x += xspd * face
+
+}

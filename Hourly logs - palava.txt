@@ -679,5 +679,5 @@ basically for checking if the player is in range im gonna use a while function e
 
 -stole the players collison code and put in the  state machine for the enemy(3:10pm)
 
-
-
+-the charger can change states( 3:25pm )
+- the charger can now charge towards you !!( 3:30pm )
