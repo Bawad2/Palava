@@ -4,7 +4,7 @@ event_inherited();
 //speed
 xspd = 1;
 yspd = 0;
-face = 1;
+face = image_xscale;
 
 //Movement limites
 Xlimit  = 100;
@@ -30,6 +30,7 @@ stateRoam = function stateRoam()
  if Xwent == Xlimit { Xstart = 0; face *= -1; Xwent = 0 };
  //change image scale based on face
  image_xscale = face;
+ 
 
 //Check for the player 
  while SeenSoFar <= SightRange
@@ -70,7 +71,9 @@ stateRoam = function stateRoam()
 		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
 			
 		//STOP
+		Xstart = 0;
 		xspd = 0;
+		Xwent = Xlimit;
 			}
 		}
 	}
@@ -88,7 +91,7 @@ xspd = 3;
 	
 //X collisons
  var _subPixel = .5;
- if place_meeting( x + xspd, y, obj_wall)
+ if place_meeting( x + xspd or x + xspd/2, y, obj_wall)
 	{
 		
 		//check for slopes
@@ -116,8 +119,8 @@ xspd = 3;
 		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
 			
 		//Change back to last state and stop
-		xspd = 0;
-		x -= sprite_width*face;
+		xspd  =  0;
+		Xwent = Xlimit;
 		state = stateRoam;
 			}
 		}

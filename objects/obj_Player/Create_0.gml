@@ -582,7 +582,7 @@ if hits > 0
 		with ( hitID )
 		{
 		{
-			Hp -= 1;; 
+			Hp -= 1; 
 		}
 		}
 		}

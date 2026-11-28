@@ -680,4 +680,33 @@ basically for checking if the player is in range im gonna use a while function e
 -stole the players collison code and put in the  state machine for the enemy(3:10pm)
 
 -the charger can change states( 3:25pm )
-- the charger can now charge towards you !!( 3:30pm )
+- the charger can now charge towards you !!( 3:30pm )\
+need to clean to cats litter D :
+
+
+back( 11:14pm )
+
+
+-ig imma work on fixing up the charger
+
+- i got no idea how to fix ts( 11:20PM)
+
+
+alr lets re map out what the charger is supposed to do
+
+Walks a certain amount of place and then charges towards the player when they see you. If it touches the player hurts. Also if it hits a wall while charging it changes direction  and continues walking
+
+- alr make that work gng( 11:34PM )
+
+- I cant figure it out T-T ( 11:41PM )
+
+im scared of missing garry. I hate this feeling so much. 
+
+HMMM
+
+I cant figure it out T-T ( 11:50pm )
+
+Gotta figure out smthing else to work on
+
+
+
