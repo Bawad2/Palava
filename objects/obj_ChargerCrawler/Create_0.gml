@@ -21,11 +21,23 @@ state = stateRoam;
 
 stateRoam = function stateRoam()
 {
-	
- //turn around when you reach the limits
+
+
+//turn around when you reach the limits
  if Xstart == 0 { Xstart = x };
  if Xstart != 0 {  Xwent =  abs(Xstart - x); }
  if Xwent == Xlimit { Xstart = 0; face *= -1; Xwent = 0 };
+ //change image scale based on face
+ image_xscale = face;
+
+//Check for the player 
+ while SeenSoFar <= SightRange
+ {
+	if place_meeting( x + SeenSoFar*face, y, obj_Player ) { state = stateCharge; }
+	SeenSoFar += 1
+ };
+ 
+ SeenSoFar = 0;
 
 //X collisons
  var _subPixel = .5;
@@ -67,3 +79,5 @@ stateRoam = function stateRoam()
  x += xspd*face;
 
 }
+stateCharge = function stateCharge()
+{}
