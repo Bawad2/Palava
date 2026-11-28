@@ -665,6 +665,19 @@ abbur SGPT 100. I just hope when i look back at this its not in sorrow.
 
 - it can hurt the player as well now( 8:11pm )
 
+---------------------------------------------------DAY 22
+November 27th, 2026
+Imma impement the no waste rule on myself now on
+
+alr what do i work on now
+Alr imma gonna work on the charging mechanic(2:58PM)
+
+when ever the the player enter a certain range infront of the chargerCrawler its gonna trigger a separte state and 	in that state the charger is gonna head directly towards the player untill it either hits the player or hits a wall or falls in hazards.
+
+
+basically for checking if the player is in range im gonna use a while function every frame.
+
+-stole the players collison code and put in the  state machine for the enemy(3:10pm)
 
 
 
