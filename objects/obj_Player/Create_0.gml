@@ -19,7 +19,8 @@ conSetup();
 //Health stuff
 HpMax = 10;
 Hp = HpMax;
-
+iframes = 30;
+iframesTimer = 0;
 
 
 
@@ -603,6 +604,11 @@ stateDead = function stateDead()
 	
 	//if hp back to max then go back to free state
 	if Hp >= HpMax { state = stateFree; image_alpha  = 1; }
+}
+stateHit  = function stateHit()
+{
+
+	
 }
 statePlayingAnimation = function stateAnimating()
 {

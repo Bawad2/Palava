@@ -734,3 +734,26 @@ Alr gotta lock in anyways
 - I wanna do smthing else before writting the brief (6:12Pm)
 
 - Fixed a few bugs with the skill object( 6:19pm )
+
+-Imma eat then actually write the brief( 6:20pm )
+
+######################## BRIEF OF THE GAME ########################
+(DATE: 29/11/2026) { 6:38PM }
+
+Basically the game is gonna be a rougelike with a metroidvania type of map(Google the terms you dont understand).The player is gonna be a able to freely explore the map and find the things they need to unlock the ending. Also for the rougelike the part. Instead of finding the movement upgrades through searching the map you unlock them by buying them from the skill shop you can access when you die. But there is places you can only unlock with the new upgrades. And in those places you can earn money faster. In the end when you unlock all the upgrades you can acces the final boss,
+
+
+-Alr writting done( 6:55pm );
+
+-alr gotta figure out what to work on next
+
+- Iframes for the player it is ( 7:02pm )
+
+- yo so halfway through making Im realizing instead of Iframes I should add hitscreen (7:20pm)
+
+
+
+
+
+
+
