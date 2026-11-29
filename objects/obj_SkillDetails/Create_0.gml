@@ -1,5 +1,6 @@
-TextChanged = 0;
+TextChanged = 1;
 Text = 0;
+textWritten = 0;
 sprite = 0;
 
 spriteToDraw = noone;
