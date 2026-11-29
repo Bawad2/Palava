@@ -8,7 +8,6 @@ if Text and instance_exists(global.selectedSkill)
 		detailText = global.selectedSkill.skillDetail;
 		TextChanged = 1;
 	}
-	show_debug_message(string(TextChanged))
 }
 if sprite and instance_exists(global.selectedSkill)
 {

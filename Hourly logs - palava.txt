@@ -731,4 +731,6 @@ Alr gotta lock in anyways
 
 -alr text wrap works( 6:10Pm )
 
+- I wanna do smthing else before writting the brief (6:12Pm)
 
+- Fixed a few bugs with the skill object( 6:19pm )

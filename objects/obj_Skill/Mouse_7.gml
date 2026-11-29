@@ -14,7 +14,7 @@ switch( skillIndex)
 	break;
 	
 	case "REDSKILL" :
-	sprite = spr_Skill
+	sprite_index = spr_SkillRED;
 	spriteHD = spr_SkillHD2;
 	skillDetail = " IM RED"
 	price = 2;
