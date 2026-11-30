@@ -56,6 +56,7 @@
     {"id":{"name":"Obj_Dummy","path":"objects/Obj_Dummy/Obj_Dummy.yy",},},
     {"id":{"name":"obj_GUI","path":"objects/obj_GUI/obj_GUI.yy",},},
     {"id":{"name":"obj_HitBox","path":"objects/obj_HitBox/obj_HitBox.yy",},},
+    {"id":{"name":"obj_hitscreen","path":"objects/obj_hitscreen/obj_hitscreen.yy",},},
     {"id":{"name":"obj_Player","path":"objects/obj_Player/obj_Player.yy",},},
     {"id":{"name":"obj_Settings","path":"objects/obj_Settings/obj_Settings.yy",},},
     {"id":{"name":"obj_Skill","path":"objects/obj_Skill/obj_Skill.yy",},},

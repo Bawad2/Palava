@@ -751,9 +751,17 @@ Basically the game is gonna be a rougelike with a metroidvania type of map(Googl
 
 - yo so halfway through making Im realizing instead of Iframes I should add hitscreen (7:20pm)
 
+basically when ever the player is hit they go to a separate state where the player knocked back and cant be hurt a whole overlay will coverover the screen‍⁬   
 
+-made the overlay sprite( 7:33pm )
 
+---------------------------------------------------DAY 24
+November 30th, 2026
 
+Continue yesterdays work
+
+- Restarted work on putting in the overlay ( 10:58Pm )
+My exam was supposed to end at 11pm(physics) i ended it so early that im already working at 10:58pm T-T
 
 
 

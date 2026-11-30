@@ -22,6 +22,7 @@ if place_meeting( x, y, pr_ENEMYS)
 	{
 	Hp -= enemyhurtby.Dmg;
 	iframesTimer = 0;
+	instance_create_layer( x, y,self.layer ,obj_hitscreen)
 	}
 	
 
