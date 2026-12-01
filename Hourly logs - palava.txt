@@ -763,5 +763,39 @@ Continue yesterdays work
 - Restarted work on putting in the overlay ( 10:58Pm )
 My exam was supposed to end at 11pm(physics) i ended it so early that im already working at 10:58pm T-T
 
+-yeah so i didnt do much after that gonna acc make the overlay work now( 11:39pm )
+
+-my brain aint working( 12;11am ) wake up early it is
+
+---------------------------------------------------DAY 25
+DECEMBER  1ST, 2026 ( last month of the year has started D: )
+
+yeah so I woke up early and stuied instead also bangla 2nd e mara khaisi
+
+Anyways now i gotta make the overlay work for realisis now.( 7:21pm )
+
+alr i got a idea. Make a everything a child of a big bad parent that exits every event if the game is paused.
+
+yk what lemme plan it out even better. 
+
+Basically whenever the player is hit a hitscreen object is created. It shows a hitoverlay on the screen. While the object exists the player can not move and also can not take damage. It will send a player into a separate state that checks for the enemys knockback pwr and addes that to the players x. Also add a bit to the Y to make it look better. Gotta make a knocked back sprite as well
+
+
+bashed my head into the wall for 5 mins staright ( 8:00pm )
+
+shi aint working.
+
+IMMA MAKE IT WORK( 9:37pm )
+
+HMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+
+I CANT FIGURE IT OUT AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA( 9:41pm )
+
+hmmmm....................................................................................................
+
+yeah i give up imma work on the charger now and then watch a tutorial for it later( 9:51pm )
+
+
+
 
 

@@ -12,7 +12,10 @@
     "name":"Enemeys",
     "path":"folders/Objects/Enemeys.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"pr_ENEMYS",
+    "path":"objects/pr_ENEMYS/pr_ENEMYS.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

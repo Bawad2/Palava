@@ -11,7 +11,7 @@ if Text and instance_exists(global.selectedSkill)
 }
 if sprite and instance_exists(global.selectedSkill)
 {
-	detailSprite = global.selectedSkill.spriteHD
+	detailSprite = global.selectedSkill.spriteHD;
 	sprite_index = detailSprite;
 }
 

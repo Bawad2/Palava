@@ -14,17 +14,18 @@ if killButton { game_restart();}
 if Hp <= 0 { state = stateDead;}
 
 //Taking damage
-if place_meeting( x, y, pr_ENEMYS)
+if place_meeting( x, y, pr_ENEMYS) and !(stateHit()  or stateDash())
 {
 	var enemyhurtby = instance_place( x, y, pr_ENEMYS)
 	
+	getKB = enemyhurtby.KBpwr
+	state = stateHit;
 	if iframesTimer < iframes
 	{
 	Hp -= enemyhurtby.Dmg;
 	iframesTimer = 0;
-	instance_create_layer( x, y,self.layer ,obj_hitscreen)
+	if !instance_exists(obj_hitscreen){	instance_create_layer( x, y,self.layer ,obj_hitscreen);}
 	}
-	
 
 }
 

@@ -80,6 +80,9 @@ Coins = global.Coins
 
 hitBox = noone;
 
+//Got hit
+getKB = 0;
+
 
 //Upgrades
 global.CurrentSkills[0] = "";
@@ -321,6 +324,8 @@ Dashed += 3
 	x += xspd;
 	
 	if Dashed >= DashPwr { state = stateFree; Dashed = 0  }
+	
+	if state = stateDash { return true } else { return false }  
 
 }
 stateRoll = function stateRoll() 
@@ -607,8 +612,13 @@ stateDead = function stateDead()
 }
 stateHit  = function stateHit()
 {
-
+	if !instance_exists(obj_hitscreen) { state = stateFree;  getKB = 0 };   
+	if !sprite_index = spr_PlayerKB  { sprite_index = spr_PlayerKB; };
 	
+	var KBackedSofar = 0;
+	if KBackedSofar <= getKB { x += 1*-face; KBackedSofar += 1; } else { KBackedSofar = 0 }
+	
+	if state = stateHit { return true } else { return true }  
 }
 statePlayingAnimation = function stateAnimating()
 {
