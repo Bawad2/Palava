@@ -795,6 +795,10 @@ hmmmm...........................................................................
 
 yeah i give up imma work on the charger now and then watch a tutorial for it later( 9:51pm )
 
+- imma add a seprate boop state for it. Basically when it hits a wall it does a little boop animation and walks back( 9:59pm )
+
+-ok so ts also don work( 10:18pm )
+
 
 
 

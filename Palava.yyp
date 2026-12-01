@@ -78,6 +78,7 @@
     {"id":{"name":"spr_bullet","path":"sprites/spr_bullet/spr_bullet.yy",},},
     {"id":{"name":"spr_ButtonBG","path":"sprites/spr_ButtonBG/spr_ButtonBG.yy",},},
     {"id":{"name":"spr_BuyButton","path":"sprites/spr_BuyButton/spr_BuyButton.yy",},},
+    {"id":{"name":"spr_ChargingCrawler_boop","path":"sprites/spr_ChargingCrawler_boop/spr_ChargingCrawler_boop.yy",},},
     {"id":{"name":"spr_ChargingCrawler","path":"sprites/spr_ChargingCrawler/spr_ChargingCrawler.yy",},},
     {"id":{"name":"spr_Coin","path":"sprites/spr_Coin/spr_Coin.yy",},},
     {"id":{"name":"spr_CrossButton","path":"sprites/spr_CrossButton/spr_CrossButton.yy",},},

@@ -1,3 +1,4 @@
+event_inherited()
 Hp = 9999;
 Dmg = 2;
 

@@ -22,7 +22,10 @@ state = stateRoam;
 
 stateRoam = function stateRoam()
 {
+	//fix the state based variables
+	stateName = "stateROAM"
 
+if xspd > 1 { xspd = 0.1  }
 
 //turn around when you reach the limits
  if Xstart == 0 { Xstart = x };
@@ -85,48 +88,39 @@ stateRoam = function stateRoam()
 }
 stateCharge = function stateCharge()
 {
+	
+		//fix the state based variables
+	stateName = "stateCHARGING"
 //Charge towards the player
 xspd = 3;
 	
 	
 //X collisons
  var _subPixel = .5;
- if place_meeting( x + xspd or x + xspd/2, y, obj_wall)
-	{
+ if place_meeting( x + xspd, y, obj_wall)
+	{			
+
+		//Change to the boop state
+		state = stateBoop;
 		
-		//check for slopes
-		if !place_meeting( x + xspd, y - abs(xspd)*2 - 3, obj_wall)
-		{
-			setOnGround()
-			while place_meeting( x + xspd, y , obj_wall) {  y -= _subPixel; }
-		} 
-		//regular collison if no slop but first celling
-		
-		else
-		{
-			//celling check
-			if !place_meeting(x + xspd, y + abs(yspd) + 2, obj_wall) 
-			{
-				while place_meeting( x + xspd, y , obj_wall) { y += 1; }
-			} 
-		//normal
-		else {
-			
-		//scoot up to the wall
-		var _pixelCheck = _subPixel * sign(xspd);
-		
-		
-		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
-			
-		//Change back to last state and stop
-		xspd  =  0;
-		Xwent = Xlimit;
-		state = stateRoam;
-			}
-		}
 	}
+
+//change the state back if you touch the player
+if place_meeting( x, y, obj_Player) { state = stateRoam; }
 
 //move
 x += xspd * face
 
+}
+stateBoop  = function stateBoop()
+{
+		//fix the state based variables
+	stateName = "stateBoop"
+	
+	if sprite_index != spr_ChargingCrawler_boop { sprite_index = spr_ChargingCrawler_boop }
+	
+	x -= (xspd/image_number) * 3;
+	
+	if event_type == ev_animation_end { state = stateRoam; sprite_index = spr_ChargingCrawler; }
+	
 }

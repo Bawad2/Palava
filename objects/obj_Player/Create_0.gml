@@ -612,7 +612,7 @@ stateDead = function stateDead()
 }
 stateHit  = function stateHit()
 {
-	if !instance_exists(obj_hitscreen) { state = stateFree;  getKB = 0 };   
+	if !instance_exists(obj_hitscreen) { state = stateFree;  getKB = 0;};   
 	if !sprite_index = spr_PlayerKB  { sprite_index = spr_PlayerKB; };
 	
 	var KBackedSofar = 0;
