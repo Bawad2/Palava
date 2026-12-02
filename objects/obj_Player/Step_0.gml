@@ -37,8 +37,12 @@ if place_meeting( x, y, pr_ENEMYS)
 
 //Check for upgrades
 if array_contains( global.CurrentSkills, "CanDash") and !upgradeDash { upgradeDash = 1; }
-
-
+if array_contains( global.CurrentSkills, "CanAirDash") and !upgradeAirDash { upgradeAirDash = 1; }
+if array_contains( global.CurrentSkills, "CanCrouch") and !upgradeCrouch { upgradeCrouch = 1; }
+if array_contains( global.CurrentSkills, "CanCrouchWalk") and !upgradeCrouchWalking { upgradeCrouchWalking = 1 };
+if array_contains( global.CurrentSkills, "CanAttack") and !upgradeAttack { upgradeAttack = 1 };
+if array_contains( global.CurrentSkills, "CanRoll ") and !upgradeRolling { upgradeRolling = 1; }
+if array_contains( global.CurrentSkills, "CanDoubleJump" ) and !upgradeDoubleJump { upgradeDoubleJump = 1; jumpMax = 2; }  
 
 state();
 

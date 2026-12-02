@@ -17,6 +17,13 @@
     {"name":"inst_76684282","path":"rooms/rm_Initialization/rm_Initialization.yy",},
     {"name":"inst_4C388477","path":"rooms/rm_Initialization/rm_Initialization.yy",},
     {"name":"inst_7562F2","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_5EE4A1BB","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_11D01B2E","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_1422D7AA","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_3985BF0B","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_512EFE75","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_1B39B14E","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_68F18BD0","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

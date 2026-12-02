@@ -55,7 +55,7 @@ DashPwr = 20;
 grav = .775
 termVel = 50;
 jspd = -6.15;
-jumpMax = 2;
+jumpMax = 1;
 jumpCount = 0;
 jumpHoldTimer = 0;
 jumpHoldFrames[0] = 10;
@@ -88,11 +88,11 @@ Hitscreen = 0;
 global.CurrentSkills[0] = "";
 
 
-uprgadeDash = 0;
-uprgadeAirdash = 1;
-uprgadeDoubleJump = 0;
+upgradeDash = 0;
+upgradeAirDash = 0;
+upgradeDoubleJump = 0;
 upgradeCrouch = 0;
-upgradeGun = 0;
+upgradeAttack = 0;
 upgradeRolling = 0;
 upgradeCrouchWalking = 0; 
 
@@ -104,9 +104,9 @@ stateFree = function stateFree()
 	getControls();
 	
 	//Change states
-	if (keyboard_check_pressed(vk_shift) or gamepad_button_check_pressed(0, gp_shoulderrb)) { if !uprgadeAirdash { if onGround { state = stateDash;} }else { state = stateDash; }  }
-	if ctrl { state = stateCrouch;  previousState = stateFree; if place_meeting( x + xspd, y, obj_wall) { x -= 3*face; } }
-	if keyboard_check_pressed(ord("X")) { state = stateAttack; }
+	if (keyboard_check_pressed(vk_shift) or gamepad_button_check_pressed(0, gp_shoulderrb)) and upgradeDash { if !upgradeAirDash { if onGround { state = stateDash;} } else { state = stateDash; } ; }
+	if ctrl and upgradeCrouch  { state = stateCrouch;  previousState = stateFree;};
+	if keyboard_check_pressed(ord("X")) and upgradeAttack { state = stateAttack; }
 
 //turn of the gameover screen if its still on
 if layer_get_visible("GameOverScreen") {  layer_set_visible( "GameOverScreen" , false );}
@@ -390,6 +390,21 @@ stateCrouch = function stateCrouch()
 	
 	if !ctrl and place_empty( x, y - sprite_width, obj_wall ) { state = stateFree;  }
 
+	
+//sprite updating
+
+#region
+
+
+//set sprite to crouch instead of idle
+if abs(xspd) > 0  { sprite_index = spr_PlayerCrouch;  } else { sprite_index = spr_PlayerCrouch;  };
+if !onGround { sprite_index = sJumping } 
+
+
+#endregion
+
+//don walk if you cant walk
+if !upgradeCrouchWalking { exit; }
 //set collisons
 	mask_index = spr_PlayerCrouch;
 	
@@ -536,17 +551,6 @@ if yspd >= 0 and !place_meeting( x + xspd, y + 1, obj_wall) and place_meeting( x
 
 #endregion
 
-//sprite updating
-
-#region
-
-
-//set sprite to crouch instead of idle
-if abs(xspd) > 0  { sprite_index = spr_PlayerCrouch;  } else { sprite_index = spr_PlayerCrouch;  };
-if !onGround { sprite_index = sJumping } 
-
-
-#endregion
 
 //MOVE
 x += xspd;

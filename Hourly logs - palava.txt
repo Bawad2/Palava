@@ -840,4 +840,10 @@ I KNOW EXCATLY WHAT I NEED TO DO
 
 IT IS CALLED DELETING ALL THIS SHIT CODE( 3:40pm )
 
-Imma like make the skill tree bigger for now and make it so you actually have to unlock the skills (    )
+Imma like make the skill tree bigger for now and make it so you actually have to unlock the skills (  3:40 )
+
+alr so i went out to play and came back
+
+Made it so it checks for all the upgrades ( 4:56pm )
+
+just realized I havent added any code for how the skill will be added for the player gotta work on that( 5:06pm )
