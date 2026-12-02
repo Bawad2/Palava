@@ -1,3 +1,4 @@
+if getPause() { getPause(); exit; } else { getPause(); }
 //bounce up and down
 t ++
 

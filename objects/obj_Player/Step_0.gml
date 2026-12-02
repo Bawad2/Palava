@@ -1,6 +1,10 @@
 //initialization
 getControls()
 
+//pause
+if getPause() { getPause();exit; }
+
+
 //count up the timers
 iframes ++;
 
@@ -14,7 +18,7 @@ if killButton { game_restart();}
 if Hp <= 0 { state = stateDead;}
 
 //Taking damage
-if place_meeting( x, y, pr_ENEMYS) and !(stateHit()  or stateDash())
+if place_meeting( x, y, pr_ENEMYS) 
 {
 	var enemyhurtby = instance_place( x, y, pr_ENEMYS)
 	
@@ -24,7 +28,8 @@ if place_meeting( x, y, pr_ENEMYS) and !(stateHit()  or stateDash())
 	{
 	Hp -= enemyhurtby.Dmg;
 	iframesTimer = 0;
-	if !instance_exists(obj_hitscreen){	instance_create_layer( x, y,self.layer ,obj_hitscreen);}
+	if !instance_exists(obj_hitscreen){	  Hitscreen = instance_create_layer( x, y,self.layer ,obj_hitscreen);}
+	show_debug_message("reahced ts atleast")
 	}
 
 }

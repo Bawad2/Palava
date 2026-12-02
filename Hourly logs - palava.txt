@@ -807,7 +807,37 @@ imma try the early wake up strat again
 December 2nd, 2026 
 yeah so it didn't work :D
 
-Hmmm tutorial it is( 11:42pm )
-Tutorial didnt help( 11:53pm  )
-lemme fix the charger rq instead( 11:57pm )
-IT WORKS( 12:09pm )
+- Hmmm tutorial it is( 11:42pm )
+- Tutorial didnt help( 11:53pm  )
+- lemme fix the charger rq instead( 11:57pm )
+- IT WORKS( 12:09pm )
+- not really happy with it tho
+
+NEW GOAL I need to get the game to a moderately shippable state by dec 5 then ship it( I really need the headphones) [ 12:13pm ]
+
+
+- Alr imma list out everything I need to make to make the game ship ready
+
+-alr im back( 1:50pm )
+- Imm gonna fix the charger stopping after hitting a wall( 1:51pm )
+lunch break ( 2:17pm )
+back( 2:57pm )
+
+Time to tell myself the truth. Yes i noticed that you can only track your time using hacktime and not lapse. But the only editor I know doesnt have support. I need to be a exception and for that I need to make somthing that is exceptional.
+
+time to lock in and actually fix it.
+
+alr so when it touchs the wall i need it to stumble backwords for a bit and then start its roam state from the place and have the face be oppsite of where the wall is
+
+
+it works sometimes TOT ( 3:08pm )
+and also the roaming stopped for sum reason :sob( 3:18pm )
+
+
+Imma give up again and work on the kb
+
+I KNOW EXCATLY WHAT I NEED TO DO
+
+IT IS CALLED DELETING ALL THIS SHIT CODE( 3:40pm )
+
+Imma like make the skill tree bigger for now and make it so you actually have to unlock the skills (    )

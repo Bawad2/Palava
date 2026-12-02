@@ -1,4 +1,5 @@
-
+event_inherited();
+if image_speed = 0 { exit; }
 
 //fly towards the player
 move_towards_point(  obj_Player.x, obj_Player.y - 10, moveSpd )

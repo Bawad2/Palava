@@ -82,7 +82,7 @@ hitBox = noone;
 
 //Got hit
 getKB = 0;
-
+Hitscreen = 0;
 
 //Upgrades
 global.CurrentSkills[0] = "";
@@ -617,8 +617,8 @@ stateHit  = function stateHit()
 	
 	var KBackedSofar = 0;
 	if KBackedSofar <= getKB { x += 1*-face; KBackedSofar += 1; } else { KBackedSofar = 0 }
+
 	
-	if state = stateHit { return true } else { return true }  
 }
 statePlayingAnimation = function stateAnimating()
 {

@@ -62,3 +62,14 @@ _spd = _spd/fps;
 if(argument_count > 2) _spd=argument[2];
 return _image+_spd >= sprite_get_number(_sprite);
 }
+
+function getPause()
+{
+	if instance_exists(obj_hitscreen)
+	{
+		image_speed = 0;
+		return true;
+	} else { image_speed = 1; return false; }
+	
+			
+}

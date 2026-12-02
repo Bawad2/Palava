@@ -16,7 +16,6 @@ switch (Button_ID)
 	//restart button
 	 layer_set_visible("GameOverScreen", false ); 
 	 obj_Player.Hp = obj_Player.HpMax;
-	 show_debug_message("button works fine code shi")
 	break;
 	
 	
@@ -28,10 +27,9 @@ switch (Button_ID)
 	{
 		global.Coins -= global.selectedSkill.price;
 		if !array_contains(global.CurrentSkills, global.selectedSkill.SkillName) { array_push( global.CurrentSkills, global.selectedSkill.SkillName)};
-		show_debug_message("You just triggerd the button")
+
 	}
 	
-	show_debug_message("Button is real")
 	
 	break;
 	
