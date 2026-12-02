@@ -48,37 +48,18 @@ if xspd > 1 { xspd = 0.1  }
  var _subPixel = .5;
  if place_meeting( x + xspd, y, obj_wall)
 	{
-		
-		//check for slopes
-		if !place_meeting( x + xspd, y - abs(xspd)*2 - 3, obj_wall)
-		{
-			setOnGround()
-			while place_meeting( x + xspd, y , obj_wall) {  y -= _subPixel; }
-		} 
-		//regular collison if no slop but first celling
-		
-		else
-		{
-			//celling check
-			if !place_meeting(x + xspd, y + abs(yspd) + 2, obj_wall) 
-			{
-				while place_meeting( x + xspd, y , obj_wall) { y += 1; }
-			} 
-		//normal
-		else {
-			
-		//scoot up to the wall
+	
+	//scoot up to the wall
 		var _pixelCheck = _subPixel * sign(xspd);
 		
 		
-		while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
+		//while !place_meeting( x + _pixelCheck, y, obj_wall)  {	x += _pixelCheck;  }
 			
 		//STOP
 		Xstart = 0;
 		xspd = 0;
 		Xwent = Xlimit;
-			}
-		}
+		
 	}
 
 
@@ -114,12 +95,12 @@ x += xspd * face
 }
 stateBoop  = function stateBoop()
 {
-		//fix the state based variables
+	//fix the state based variables
 	stateName = "stateBoop"
 	
 	if sprite_index != spr_ChargingCrawler_boop { sprite_index = spr_ChargingCrawler_boop }
 	
-	x -= (xspd/image_number) * 3;
+	x -= (xspd/image_number) * face ;
 	
 	if event_type == ev_animation_end { state = stateRoam; sprite_index = spr_ChargingCrawler; }
 	
