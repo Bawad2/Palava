@@ -876,6 +876,12 @@ i somtimes forget that there is a whole ass physics engine inside GMS2
 
 anyways working on implementing the KB now( 11:32pm )
 
+i have decided on added a separate recovering state so the game feels better( 12:04Pm )
+
+my head like acc just like full on spinned like rn imma go sleep( 12:07pm )
+
+
+
 
 
 
