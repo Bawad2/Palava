@@ -847,3 +847,42 @@ alr so i went out to play and came back
 Made it so it checks for all the upgrades ( 4:56pm )
 
 just realized I havent added any code for how the skill will be added for the player gotta work on that( 5:06pm )
+
+neva mind i did
+
+alr it works fine( 5:30pm )
+
+
+
+---------------------------------------------------DAY 27
+December 3rd, 2026
+
+procrastination is so tuff. I did that all day.
+
+
+I HAVE TO GET THE HITSCREEN TO WORK TODAY.( 7:21pm )
+
+ok so step one plan it all out
+
+basically Whenever the player is hit a new object will spawn called hitscreen. The hitscreen object will pause all the things on the screen with the pause screen event. When the hitscreen spawns it will play the overlay on the screen. Overlay size needs to be the same as the viewport. When the animation of the hitscreen ends object dies and the pause stops. The player sprite will change in this state.
+
+ok so the overlay spawns well ( 7:38pm )
+
+Alr so now its the KB( 10:39 ){ sir aschilo }
+
+So when the player gets attack or touchs a enemy, The player is gonna take the KBpwr variable from the enemy and then minus that from himself everyframe the hitscreen is active. The player will also have to get which direction the enemy is { use point direction for that one } and then launch the exact oppsite way. wait lets see if there is any built in function
+
+i somtimes forget that there is a whole ass physics engine inside GMS2
+
+anyways working on implementing the KB now( 11:32pm )
+
+
+
+
+
+
+
+
+
+
+

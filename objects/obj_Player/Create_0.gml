@@ -83,6 +83,7 @@ hitBox = noone;
 //Got hit
 getKB = 0;
 Hitscreen = 0;
+hitDirection = 0;
 
 //Upgrades
 global.CurrentSkills[0] = "";
@@ -615,12 +616,14 @@ stateDead = function stateDead()
 	if Hp >= HpMax { state = stateFree; image_alpha  = 1; }
 }
 stateHit  = function stateHit()
-{
+{	
 	if !instance_exists(obj_hitscreen) { state = stateFree;  getKB = 0;};   
 	if !sprite_index = spr_PlayerKB  { sprite_index = spr_PlayerKB; };
 	
+	
+	
 	var KBackedSofar = 0;
-	if KBackedSofar <= getKB { x += 1*-face; KBackedSofar += 1; } else { KBackedSofar = 0 }
+	if KBackedSofar <= getKB { x += (getKB/10)*hitDirection; KBackedSofar += 1; } else { KBackedSofar = 0 }
 
 	
 }

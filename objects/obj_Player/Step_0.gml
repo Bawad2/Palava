@@ -2,7 +2,7 @@
 getControls()
 
 //pause
-if getPause() { getPause();exit; }
+if getPause() and !state = stateHit { getPause();exit; }
 
 
 //count up the timers
@@ -23,6 +23,8 @@ if place_meeting( x, y, pr_ENEMYS)
 	var enemyhurtby = instance_place( x, y, pr_ENEMYS)
 	
 	getKB = enemyhurtby.KBpwr
+	hitDirection = sign(x - enemyhurtby.x)
+	if hitDirection == 0 { hitDirection = face; }
 	state = stateHit;
 	if iframesTimer < iframes
 	{
