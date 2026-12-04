@@ -617,9 +617,10 @@ stateDead = function stateDead()
 }
 stateHit  = function stateHit()
 {	
-	if !instance_exists(obj_hitscreen) { state = stateRecover;  getKB = 0;};   
+	if !instance_exists(obj_hitscreen)  { state = stateRecover;  getKB = 0;};   
 	if !sprite_index = spr_PlayerKB  { sprite_index = spr_PlayerKB; };
-	
+	//hit harder if your sprinting
+	if shiftkey { getKB += 4 }
 	
 	
 	var KBackedSofar = 0;

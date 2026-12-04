@@ -31,6 +31,7 @@ if place_meeting( x, y, pr_ENEMYS) and !Invincible
 	Hp -= enemyhurtby.Dmg;
 	iframesTimer = 0;
 	if !instance_exists(obj_hitscreen){	  Hitscreen = instance_create_layer( x, y,self.layer ,obj_hitscreen);}
+
 	}
 
 }

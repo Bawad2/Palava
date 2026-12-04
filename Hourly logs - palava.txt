@@ -890,7 +890,14 @@ Ok so lets start off with adding the recovery state( 11:41pm )
 
 kinda works ig( 3:54pm )
 
+im back( 6:09pm ) REMEMBER TO EDIT OUT THE WASTE 27 minutes 
 
+idk KB is working now but somthing is missing
 
+lemme quickly make it so bullets give you KB as well( 6:10pm )
 
+ig the kb works except when you run into a enemy( 6:18pm )
 
+lemme fix that rq( 6:19pm )
+
+i have zero idea on how to fix that phasing thing( 6:32pm )

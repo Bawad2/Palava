@@ -19,4 +19,4 @@ y += yspd;
 if place_meeting( x, y, obj_wall ) || place_meeting(x, y, obj_HitBox) { instance_destroy(); }
 
 //hurt the player and die
-if place_meeting( x, y, obj_Player ) {   obj_Player.Hp -= Dmg; instance_destroy();  }
+if place_meeting( x, y, obj_Player ) {   obj_Player.Hp -= Dmg;   }
