@@ -878,15 +878,17 @@ anyways working on implementing the KB now( 11:32pm )
 
 i have decided on added a separate recovering state so the game feels better( 12:04Pm )
 
-my head like acc just like full on spinned like rn imma go sleep( 12:07pm )
+my head like actually just like full on spinned like rn imma go sleep( 12:07pm )
+
+---------------------------------------------------DAY 28
+December 4th, 2026
+
+KB SHALL BE BEATEN TODAY. Also IMMA LOG 7 HOURS TODAY ik that aint happening.
 
 
+Ok so lets start off with adding the recovery state( 11:41pm )
 
-
-
-
-
-
+kinda works ig( 3:54pm )
 
 
 

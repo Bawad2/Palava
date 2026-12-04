@@ -93,6 +93,7 @@
     {"id":{"name":"spr_Playeridle","path":"sprites/spr_Playeridle/spr_Playeridle.yy",},},
     {"id":{"name":"spr_PlayerJump","path":"sprites/spr_PlayerJump/spr_PlayerJump.yy",},},
     {"id":{"name":"spr_PlayerKB","path":"sprites/spr_PlayerKB/spr_PlayerKB.yy",},},
+    {"id":{"name":"spr_PlayerRecover","path":"sprites/spr_PlayerRecover/spr_PlayerRecover.yy",},},
     {"id":{"name":"spr_PlayerRun","path":"sprites/spr_PlayerRun/spr_PlayerRun.yy",},},
     {"id":{"name":"spr_PlayerWalk","path":"sprites/spr_PlayerWalk/spr_PlayerWalk.yy",},},
     {"id":{"name":"spr_Skill","path":"sprites/spr_Skill/spr_Skill.yy",},},

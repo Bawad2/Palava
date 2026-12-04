@@ -21,8 +21,8 @@ HpMax = 10;
 Hp = HpMax;
 iframes = 30;
 iframesTimer = 0;
-
-
+Invincible = false;
+loopedTheAnimation = 0
 
 //spites
 #region
@@ -617,7 +617,7 @@ stateDead = function stateDead()
 }
 stateHit  = function stateHit()
 {	
-	if !instance_exists(obj_hitscreen) { state = stateFree;  getKB = 0;};   
+	if !instance_exists(obj_hitscreen) { state = stateRecover;  getKB = 0;};   
 	if !sprite_index = spr_PlayerKB  { sprite_index = spr_PlayerKB; };
 	
 	
@@ -625,6 +625,20 @@ stateHit  = function stateHit()
 	var KBackedSofar = 0;
 	if KBackedSofar <= getKB { x += (getKB/10)*hitDirection; KBackedSofar += 1; } else { KBackedSofar = 0 }
 
+	
+}
+stateRecover = function stateRecover()
+{
+	//Change the sprite and become invinsible
+	if sprite_index != spr_PlayerRecover { sprite_index = spr_PlayerRecover; Invincible = true }
+	
+	//check how many times the animation has looped
+
+	if animation_end() {   loopedTheAnimation += 1; show_debug_message(string(loopedTheAnimation))  }
+	
+	//Change back when you recover
+	if loopedTheAnimation >= 3 {  Invincible = false;state = stateFree; loopedTheAnimation = 0; }
+	
 	
 }
 statePlayingAnimation = function stateAnimating()
