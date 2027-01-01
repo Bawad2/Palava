@@ -26,7 +26,7 @@
   "origin":0,
   "parent":{
     "name":"Hazards",
-    "path":"folders/Sprites/Enemys/Hazards.yy",
+    "path":"folders/Sprites/Hazards.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

@@ -32,8 +32,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"screenOverlays",
-    "path":"folders/Sprites/screenOverlays.yy",
+    "name":"Debug stuff",
+    "path":"folders/Sprites/Debug stuff.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

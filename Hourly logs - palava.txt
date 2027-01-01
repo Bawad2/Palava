@@ -943,6 +943,52 @@ alr now that im back after a long ahh while i need figure out how to restart wor
 - Alr im still a bit confused on what to work on
 - lemme fix up a bit of the stuff the got fuhed up rq(2:30Pm )
 -alr started work on a recover state for the charger crawler( 2:39 PM )
+- restarted work after all the distractions( 9:30 PM )
+
+Oke oke oke so i need add some changes to the plan for the entire game. When i started this project i def aimed towards it taking more then 200hrs. Now that my plans have changed let me change the goals.
+NEW GOALS
+
+- No need for anymore enemies- Just make the game a platforming based rougelike instead of being based on attacks stuff
+
+so the things i need to get completed are 
+- hazards that you can actually die to.
+- The art 
+- Fix up the skill tree ( looks )
+- A better menu system.
+- Map design that makes you need to use the upgrades
+- A opening and ending cutscene
+- dialogue system
+-  The polish when you come across it
+
+Im currently projecting about 150hrs before this version is completed. I really want to complete this game tho. Nothing is stopping YOU FROM WORKING ON THIS JAWAD. I KNOW THAT YOU ARE VISTING THESE TEXTS AGAIN. you better atleast you dumass. Please dont fuck up the ssc. AND DONT YOU DARE BLAME ME FOR IT. Im trying my best... im not am I... please live a life I wanted you to live. dame im restarted. No one better read this other then me lol.
+
+alr time to restart work ( 9:41 PM )
+
+- gonna work on a bunch of hazards now.
+Basically touching a hazard just deals one hurt of dmg then spawns you to the last solid block you were on.
+
+basically there is gonna be a object tracking under the player. It gonna teleport to the last spot that the player was standing on solid ground on.
+
+
+- alr the hazards lwk work but i gotta add the knock back and a animation stuff (10:16 PM)
+
+tbh i wanna work on smthing more fun rn
+
+lemme make a mock up for skill tree
+
+alr me sleepy now(10:32 PM)
+
+i go bye bye
+
+
+
+
+
+
+
+
+
+
 
 
 
