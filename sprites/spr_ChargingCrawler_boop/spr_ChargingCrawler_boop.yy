@@ -28,8 +28,8 @@
   "nineSlice":null,
   "origin":1,
   "parent":{
-    "name":"Enemys",
-    "path":"folders/Sprites/Enemys.yy",
+    "name":"ChargerCrawler",
+    "path":"folders/Sprites/Enemys/ChargerCrawler.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

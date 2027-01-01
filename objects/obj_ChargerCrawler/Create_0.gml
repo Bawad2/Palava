@@ -16,6 +16,11 @@ Xwent   = 0;
 SightRange = 50;
 SeenSoFar  = 0;
 
+//recover stuff
+recoverTime = 100;
+recoverTimer = 1000;
+
+
 
 //state machine
 state = stateRoam;
@@ -73,7 +78,7 @@ if xspd > 1 { xspd = 1 }
 stateCharge = function stateCharge()
 {
 	
-		//fix the state based variables
+	//fix the state based variables
 	stateName = "stateCHARGING"
 //Charge towards the player
 xspd = 3;
@@ -90,11 +95,30 @@ xspd = 3;
 	}
 
 //change the state back if you touch the player
-if place_meeting( x, y, obj_Player) { state = stateRoam; }
+if place_meeting( x, y, obj_Player) { state = stateRecover; }
 
 //move
 x += xspd * face
 
+}
+stateRecover = function stateRecover()
+{
+	
+//fix the state based variables
+stateName = "stateRecover"
+
+//start the state
+if recoverTimer >= 999 
+{ 
+	recoverTimer = recoverTime;
+	sprite_index = spr_ChargingCrawlerRecover;
+}
+
+//count down timer
+recoverTimer --;
+
+//end the state
+if recoverTimer <= 0 { state = stateRoam; recoverTimer = 1000; sprite_index = spr_ChargingCrawler  }
 }
 stateBoop  = function stateBoop()
 {
